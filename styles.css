@@ -1,0 +1,146 @@
+:root{
+  --bg:#060d10;
+  --bg2:#0a1114;
+  --panel:#0b1216;
+  --gold:#c9923f;
+  --gold-soft:#e4bd78;
+  --cream:#f5efe6;
+  --muted:#c8c2b9;
+  --line:rgba(201,146,63,.45);
+  --green:#7ca95c;
+  --amber:#e4a33d;
+  --cyan:#31c9d8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(180deg,#050b0e 0%,#081013 60%,#060b0d 100%);color:var(--cream);font-family:Arial,Helvetica,sans-serif;min-height:100vh}
+a{color:inherit}
+.site-header{height:76px;padding:0 clamp(22px,3vw,52px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(201,146,63,.2);background:rgba(4,10,13,.96);position:sticky;top:0;z-index:20}
+.brand{text-decoration:none;display:flex;gap:12px;align-items:center;min-width:260px}
+.brand-mark{font-size:26px;color:var(--gold)}
+.brand strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:20px;letter-spacing:.07em;font-weight:600}
+.brand small{display:block;margin-top:2px;font-family:Georgia,'Times New Roman',serif;font-size:12px;color:#d9d0c2}
+nav{display:flex;align-items:center;gap:34px;height:100%}
+nav a{text-decoration:none;font-size:13px;letter-spacing:.045em;display:flex;align-items:center;height:100%;position:relative}
+nav a.active{color:var(--gold-soft)}
+nav a.active:after{content:"";position:absolute;bottom:11px;left:0;right:0;height:2px;background:var(--gold)}
+main{max-width:1600px;margin:0 auto;padding:0 20px 46px}
+.hero{margin-top:16px;border:1px solid var(--line);min-height:510px;display:grid;grid-template-columns:minmax(410px,.88fr) minmax(660px,1.72fr);background:radial-gradient(circle at 67% 45%,rgba(166,113,45,.12),transparent 33%),linear-gradient(110deg,#071116 0%,#081116 45%,#050a0c 100%);overflow:hidden;position:relative}
+.hero:before,.hero:after{content:"";position:absolute;pointer-events:none;inset:8px;border-top:1px solid rgba(201,146,63,.25);border-bottom:1px solid rgba(201,146,63,.25)}
+.hero-copy{padding:48px 32px 34px 38px;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.12em;margin:0 0 10px}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(54px,5.2vw,82px);line-height:.95;letter-spacing:-.025em;margin:0 0 14px;color:#f7f1e9}
+.tagline{font-family:Georgia,'Times New Roman',serif;color:var(--gold-soft);font-size:22px;margin:0 0 20px;font-weight:700}
+.description{font-size:18px;line-height:1.55;max-width:520px;margin:0 0 26px;color:#f0ece6}
+.why{display:grid;grid-template-columns:90px 1fr;gap:18px;border:1px solid rgba(201,146,63,.45);padding:18px 20px;max-width:520px;background:rgba(5,11,14,.72)}
+.why-icon{font-size:62px;color:var(--gold);line-height:1;display:flex;align-items:center;justify-content:center}
+.why h2{font-size:15px;color:var(--gold-soft);letter-spacing:.06em;margin:0 0 8px}
+.why p{font-size:14px;line-height:1.5;color:#e2ddd5;margin:0}
+.why .mission{margin-top:10px;color:var(--gold-soft)}
+.hero-art{min-width:0;position:relative;background:#050b0d;overflow:hidden}
+.hero-art img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;filter:saturate(.95) contrast(1.02)}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,11,14,.7) 0%,transparent 18%,transparent 88%,rgba(5,11,14,.28) 100%);pointer-events:none}
+.games-section{padding-top:16px}
+.section-title{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center;margin:0 0 18px}
+.section-title span{height:1px;background:linear-gradient(90deg,transparent,var(--line))}
+.section-title span:last-child{background:linear-gradient(90deg,var(--line),transparent)}
+.section-title h2{font-family:Georgia,'Times New Roman',serif;color:var(--gold-soft);font-size:25px;letter-spacing:.06em;margin:0}
+.game-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.game-card{border:1px solid rgba(201,146,63,.38);background:linear-gradient(180deg,#0c1215 0%,#0a1114 100%);min-width:0;display:grid;grid-template-rows:auto 1fr;overflow:hidden}
+.card-image-link{display:block;overflow:hidden;background:#071014;aspect-ratio:1 / 1}
+.card-image-link img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .22s ease}
+.game-card:hover .card-image-link img{transform:scale(1.015)}
+.card-copy{padding:20px 22px 22px;display:flex;flex-direction:column;min-height:230px}
+.card-copy h3{font-family:Georgia,'Times New Roman',serif;font-size:29px;line-height:1.05;margin:0 0 8px;font-weight:500;color:#f3ede4}
+.card-copy .topic{font-size:13px;letter-spacing:.06em;font-weight:800;margin:0 0 14px}
+.roots .topic,.roots .view-link{color:var(--green)}
+.flowers .topic,.flowers .view-link{color:var(--amber)}
+.hunt .topic,.hunt .view-link{color:var(--cyan)}
+.card-copy>p:not(.topic){font-size:16px;line-height:1.48;color:#e3ddd5;margin:0 0 18px}
+.view-link{margin-top:auto;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.04em;width:max-content;padding:5px 0}
+.view-link:focus-visible,nav a:focus-visible,.brand:focus-visible,.card-image-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:1100px){
+  .site-header{height:auto;min-height:70px;gap:18px}.brand small{display:none}nav{gap:20px}
+  .hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:42px 36px}.hero-art{min-height:500px}.hero-art img{object-position:center}
+  .game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  main{padding:0 12px 30px}.site-header{padding:12px 16px;align-items:flex-start}.brand{min-width:auto}.brand strong{font-size:16px}.brand-mark{font-size:20px}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}nav a{font-size:11px;height:32px}nav a.active:after{bottom:0}
+  .hero{margin-top:10px}.hero-copy{padding:34px 24px}.eyebrow{font-size:11px}h1{font-size:48px}.tagline{font-size:19px}.description{font-size:16px}.why{grid-template-columns:60px 1fr;padding:16px}.why-icon{font-size:44px}.hero-art{min-height:360px}
+  .game-grid{grid-template-columns:1fr}.card-copy h3{font-size:26px}
+}
+@media (max-width:440px){
+  .site-header{display:block}.brand{margin-bottom:8px}nav{justify-content:flex-start}.hero-copy{padding:28px 18px}.hero-art{min-height:300px}.why{grid-template-columns:1fr}.why-icon{justify-content:flex-start}
+}
+
+/* V7: permanent collection-grid structure and portfolio BACK control. */
+.site-header{justify-content:flex-start;gap:18px}
+.back-button{
+  flex:0 0 auto;text-decoration:none;border:1px solid rgba(201,146,63,.58);color:var(--gold-soft);
+  min-height:38px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;letter-spacing:.055em;border-radius:999px;background:#071014;
+}
+.back-button:hover{background:#10191d}
+.back-button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.brand{margin-right:auto}
+
+/* Existing collection hero stays fixed; the game area is a real responsive grid in normal flow. */
+.games-section{display:none}
+.hero{align-items:stretch;overflow:visible}
+.hero-thumbnails{
+  min-width:0;position:relative;background:#050b0d;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  column-gap:18px;row-gap:40px;
+  padding:30px 28px;
+  align-content:center;align-items:stretch;
+}
+.hero-thumbnails:after{display:none}
+.hero-game{
+  min-width:0;display:flex;flex-direction:column;
+  border:1px solid rgba(201,146,63,.42);
+  background:linear-gradient(180deg,#0a1013 0%,#080e11 100%);
+  overflow:hidden;
+}
+.hero-game-image{
+  display:block;width:100%;aspect-ratio:1/1;overflow:hidden;
+  border:0;border-radius:0;background:#05090b;box-shadow:none;
+}
+.hero-game-image img{width:100%;height:100%;display:block;filter:none}
+.hero-game.roots .hero-game-image img{object-fit:cover;object-position:48% 50%}
+.hero-game.flowers .hero-game-image img{object-fit:cover;object-position:50% 50%}
+.hero-game.hunt .hero-game-image img{object-fit:contain;object-position:center;background:#020609}
+.hero-game-copy{padding:14px 15px 16px;display:flex;flex-direction:column;flex:1}
+.hero-game-copy h2{font-family:Georgia,'Times New Roman',serif;font-size:20px;line-height:1.05;font-weight:500;margin:0 0 6px;color:#f3ede4}
+.hero-game-copy .topic{font-size:10px;letter-spacing:.065em;font-weight:800;margin:0 0 8px}
+.hero-game.roots .topic,.hero-game.roots .view-link{color:var(--green)}
+.hero-game.flowers .topic,.hero-game.flowers .view-link{color:var(--amber)}
+.hero-game.hunt .topic,.hero-game.hunt .view-link{color:var(--cyan)}
+.hero-game-copy>p:not(.topic){font-size:12px;line-height:1.42;color:#e3ddd5;margin:0 0 10px}
+.hero-game-copy .view-link{
+  margin-top:auto;text-decoration:none;font-weight:800;font-size:11px;letter-spacing:.04em;
+  width:max-content;padding:10px 0 2px;aspect-ratio:auto;border:0;background:none;box-shadow:none;overflow:visible;
+}
+.hero-game-image:focus-visible,.hero-game-copy .view-link:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+@media (max-width:1100px){
+  .site-header{flex-wrap:wrap}.brand{margin-right:auto}
+  .hero-thumbnails{grid-template-columns:repeat(2,minmax(0,1fr));padding:24px;column-gap:14px;row-gap:40px;align-content:start}
+  .hero-game-copy h2{font-size:19px}
+}
+@media (max-width:720px){
+  .site-header{gap:10px}.back-button{order:0}.brand{order:1;flex:1 1 auto}.site-header nav{order:2;width:100%}
+  .hero-thumbnails{grid-template-columns:1fr;padding:18px;row-gap:40px}
+  .hero-game{max-width:520px;width:100%;margin:0 auto}
+  .hero-game-copy h2{font-size:23px}
+  .hero-game-copy>p:not(.topic){font-size:14px}
+}
+
+/* THREE GREEN collection card */
+.hero-game.three-green .hero-game-image img{object-fit:cover;object-position:center}
+.hero-game.three-green .topic,.hero-game.three-green .view-link{color:#8fcf63}
+
+/* STAY BURIED collection card: newest game occupies grid position 1. */
+.hero-game.stay-buried .hero-game-image img{object-fit:cover;object-position:center}
+.hero-game.stay-buried .topic,.hero-game.stay-buried .view-link{color:#54b9ad}
+
+/* Regression rule: All collection thumbnails must fill the locked 1:1 card image area edge-to-edge. Do not use contain or baked-in matte bars for individual cards. */
